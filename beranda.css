@@ -1,0 +1,358 @@
+@font-face {
+    font-family: starborn;
+    src: url("Fonts/Starborn.ttf") format("truetype");
+}
+
+body.beranda {
+    background-image: url(bg\ beranda.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+.welcome h1,h2 {
+    font-family: "Starborn", sans-serif;
+}
+
+.beranda-isi {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 15px;
+    padding: 15px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+    overflow: hidden;
+}
+
+.gallery,
+.tengah,
+.sdgs-list {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.welcome:hover,
+.penjelasansingkat:hover,
+.quote:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+/* Galeri sebelah kiri */
+
+.gallery {
+    background-color: #ddf5fa;
+    border: 4px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    min-height: 400px;
+    box-shadow: 3px 4px 8px rgba(0,0,0, 0.15);
+}
+
+.gallery img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.gallery h2{
+    color: #226074;
+    text-align: center;
+}
+
+/* tengah */
+
+.tengah{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* selamat datang, tengah */
+
+.welcome{
+    background-color: #85e5f0;
+    border: 4px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 3px 4px 8px rgba(0,0,0, 0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.welcome h1 {
+    color: #28677C;
+    text-align: center;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.welcome p {
+    color: #285B6B;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* penjelasan - tengah */
+
+.penjelasansingkat {
+    background-color: #EAFBFD;
+      border: 4px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.penjelasansingkat h2 {
+    color: #28677C;
+    text-align: center;
+}
+
+.penjelasansingkat p {
+    color: #285B6B;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.penjelasansingkat img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+/* kartunya */
+
+.quote {
+    background-color: #77C8DD;
+    border: 4px solid white;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.quote h3 {
+    color: #20596D;
+}
+
+.quote p {
+    color: #174B5C;
+    font-style: italic;
+}
+
+/* 17 SDGS TUJUAN - kanan */
+
+.sdgs-list{
+     background-color: #DDF5FA;
+    border: 4px solid white;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.sdgs-list h2 {
+    color: #397F95;
+    text-align: center;
+}
+
+/* SDGS GRID */
+
+.sdgs-gridkanan {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+/* sdgs flip card */
+
+
+.sdgs-card {
+    background-color: transparent;
+    aspect-ratio: 1 / 1;
+    perspective: 1000px;
+    min-width: 0;
+}
+
+.sdg-card-in {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s;
+    transform-style: preserve-3d;
+}
+
+.sdgs-card:hover .sdg-card-in {
+    transform: rotateY(180deg);
+}
+
+.sdg-depan,
+.sdg-belakang {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    border: 2px solid white;
+    backface-visibility: hidden;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.sdg-depan img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.sdg-belakang{
+    background-color: #b5e5f0;
+    color: #20596D;
+    transform: rotateY(180deg);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 8px;
+    font-size: 13px;
+}
+
+.sdg-belakang h3{
+    font-size: 10px;
+    margin: 4px 0;
+    line-height: 1.3;
+}
+
+@media (max-width: 900px) {
+    .beranda-isi {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .sdgs-list {
+        grid-column: 1 / -1;
+    }
+
+    .sdgs-gridkanan {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .beranda-isi {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .sdgs-list {
+        grid-column: auto;
+    }
+
+    .sdgs-gridkanan {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.falling-bubbles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.falling-bubbles span {
+    position: absolute;
+    top: -30px;
+    color: #ffffff;
+    font-size: 35px;
+    opacity: 0.8;
+    animation: falling 8s linear infinite;
+}
+
+.falling-bubbles span:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.falling-bubbles span:nth-child(2) {
+    left: 15%;
+    animation-delay: 2s;
+}
+
+.falling-bubbles span:nth-child(3) {
+    left: 25%;
+    animation-delay: 4s;
+}
+
+.falling-bubbles span:nth-child(4) {
+    left: 35%;
+    animation-delay: 1s;
+}
+
+.falling-bubbles span:nth-child(5) {
+    left: 45%;
+    animation-delay: 3s;
+}
+
+.falling-bubbles span:nth-child(6) {
+    left: 55%;
+    animation-delay: 5s;
+}
+
+.falling-bubbles span:nth-child(7) {
+    left: 65%;
+    animation-delay: 2s;
+}
+
+.falling-bubbles span:nth-child(8) {
+    left: 75%;
+    animation-delay: 4s;
+}
+
+.falling-bubbles span:nth-child(9) {
+    left: 85%;
+    animation-delay: 1s;
+}
+
+.falling-bubbles span:nth-child(10) {
+    left: 95%;
+    animation-delay: 3s;
+}
+
+@keyframes falling {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    90% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(180deg);
+        opacity: 0;
+    }
+}

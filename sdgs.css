@@ -1,0 +1,196 @@
+
+@font-face {
+    font-family: "Starborn";
+    src: url("Fonts/Starborn.ttf");
+}
+
+.sdgs-section h1 {
+    font-family: "Starborn", sans-serif;
+    color: #79552f;
+    font-size: 25px;
+} 
+
+body.sdgs-page {
+    margin: 0;
+    background-color: #f7e8a6;
+    font-family: "Trebuchet MS", sans-serif;
+    color: #654b32;
+}
+
+.sdgs-page .falling-bubbles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.sdgs-page .falling-bubbles span {
+    position: absolute;
+    top: -50px;
+    color: #a9854f;
+    font-size: 23px;
+    opacity: 0.65;
+    animation: sdgs-fall 12s linear infinite;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(1) {
+    left: 8%;
+    animation-delay: 0s;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(2) {
+    left: 20%;
+    animation-delay: 3s;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(3) {
+    left: 35%;
+    animation-delay: 6s;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(4) {
+    left: 52%;
+    animation-delay: 1s;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(5) {
+    left: 72%;
+    animation-delay: 4s;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(6) {
+    left: 90%;
+    animation-delay: 7s;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(7) {
+    left: 43%;
+    animation-delay: 8s;
+}
+
+.sdgs-page .falling-bubbles span:nth-child(8) {
+    left: 82%;
+    animation-delay: 2s;
+}
+
+@keyframes sdgs-fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.65;
+    }
+
+    90% {
+        opacity: 0.65;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+.sdgs-content {
+    position: relative;
+    z-index: 3;
+    padding: 20px 0;
+}
+
+.sdgs-section {
+    margin: 45px 5%;
+    text-align: center;
+    scroll-margin-top: 30px;
+}
+
+.sdgs-section h1 {
+    font-family: "Starborn", sans-serif;
+    color: #79552f;
+    font-size: 25px;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 0px #fff1bd;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.sdgs-section h1:hover {
+    transform: scale(1.04);
+    color: #a77a3f;
+}
+
+.sdgs-section img {
+    display: block;
+    width: 90%;
+    max-width: 1100px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 18px;
+    transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.sdgs-section img:hover {
+    transform: translateY(-7px) scale(1.015);
+    filter: drop-shadow(0 10px 12px rgba(111, 76, 35, 0.3));
+}
+
+.sdgs-page .footer {
+    position: relative;
+    z-index: 4;
+    overflow: hidden;
+    text-align: center;
+    padding: 25px 10px;
+    background: linear-gradient(135deg, #e9cf80, #d4ae68, #f1dfa4);
+    color: #654b32;
+    margin-top: 50px;
+}
+
+.sdgs-page .footer p {
+    position: relative;
+    z-index: 2;
+    margin: 8px;
+}
+
+.sdgs-page .footer .bubbles span {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    margin: 0 12px;
+    border-radius: 50%;
+    background-color: rgba(255, 250, 220, 0.7);
+    animation: sdgs-footer-bubble 3s ease-in-out infinite alternate;
+}
+
+.sdgs-page .footer .bubbles span:nth-child(even) {
+    animation-delay: 1s;
+}
+
+@keyframes sdgs-footer-bubble {
+    from {
+        transform: translateY(5px);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .sdgs-section {
+        margin: 30px 3%;
+    }
+
+    .sdgs-section h1 {
+        font-size: 18px;
+    }
+
+    .sdgs-section img {
+        width: 96%;
+    }
+}
